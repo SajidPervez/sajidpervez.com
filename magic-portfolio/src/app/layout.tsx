@@ -67,8 +67,8 @@ export default async function RootLayout({
                     transition: style.transition,
                     scaling: style.scaling,
                     "viz-style": dataStyle.variant,
-                  })};
-                  
+                  }).replace(/</g, "\\u003c")};
+
                   // Apply default values
                   Object.entries(config).forEach(([key, value]) => {
                     root.setAttribute('data-' + key, value);
