@@ -15,7 +15,7 @@
     "@astrojs/mdx": "^4.0.0",
     "@astrojs/preact": "^4.0.0",
     "@astrojs/react": "^4.0.0",
-    "@astrojs/rss": "^4.0.7",
+    "@astrojs/rss": "^4.0.20",
     "@astrojs/tailwind": "^5.1.0",
     "@astrojs/vercel": "^8.0.4",
     "@iconify-json/mdi": "^1.1.68",
